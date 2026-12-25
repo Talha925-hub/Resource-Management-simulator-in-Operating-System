@@ -1,0 +1,110 @@
+2026-11-19 21:40:24,097 - aqt.main - INFO - installer 16120 aqtinstall(aqt) v3.3.0 on Python 3.13.3 [CPython MSC v.1943 64 bit (AMD64)]
+2026-11-19 21:40:24,098 - aqt.helper - DEBUG - helper 16120 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/Updates.xml.sha256
+2026-11-19 21:40:34,579 - aqt.helper - DEBUG - helper 16120 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/683/mingw/Updates.xml.sha256
+2026-11-19 21:40:37,103 - aqt.helper - DEBUG - helper 16120 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/683/mingw/Updates.xml.sha256
+2026-11-19 21:40:38,941 - aqt.helper - DEBUG - helper 16120 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/683/mingw/Updates.xml.sha256
+2026-11-19 21:40:40,581 - aqt.helper - DEBUG - helper 16120 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/683/mingw/Updates.xml.sha256
+2026-11-19 21:40:42,117 - aqt.helper - DEBUG - helper 16120 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/683/mingw/Updates.xml.sha256
+2026-11-19 21:40:43,754 - aqt.helper - DEBUG - helper 16120 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/683/mingw/Updates.xml.sha256
+2026-11-19 21:40:47,452 - aqt.archives - INFO - archives 16120 Found extension qtpdf
+2026-11-19 21:40:51,719 - aqt.helper - DEBUG - helper 20172 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtbase-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha256
+2026-11-19 21:40:51,751 - aqt.helper - DEBUG - helper 20560 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtsvg-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha256
+2026-11-19 21:40:51,841 - aqt.helper - DEBUG - helper 17488 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtdeclarative-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha256
+2026-11-19 21:40:51,862 - aqt.helper - DEBUG - helper 14548 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qttools-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha256
+2026-11-19 21:40:52,564 - aqt.helper - INFO - helper 20172 Downloading qtbase...
+2026-11-19 21:40:52,565 - aqt.installer - DEBUG - installer 20172 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtbase-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:40:52,766 - aqt.helper - INFO - helper 17488 Downloading qtdeclarative...
+2026-11-19 21:40:52,766 - aqt.installer - DEBUG - installer 17488 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtdeclarative-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:40:53,301 - aqt.helper - INFO - helper 20560 Downloading qtsvg...
+2026-11-19 21:40:53,301 - aqt.installer - DEBUG - installer 20560 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtsvg-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:40:53,485 - aqt.helper - INFO - helper 14548 Downloading qttools...
+2026-11-19 21:40:53,486 - aqt.installer - DEBUG - installer 14548 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qttools-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:40:54,097 - aqt.helper - DEBUG - helper 20560 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtsvg-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:40:54,097 - aqt.helper - DEBUG - helper 20172 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtbase-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:40:54,098 - aqt.helper - INFO - helper 20172 Redirected: mirror.maeen.sa
+2026-11-19 21:40:54,508 - aqt.helper - DEBUG - helper 17488 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtdeclarative-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:40:54,508 - aqt.helper - INFO - helper 17488 Redirected: mirror.maeen.sa
+2026-11-19 21:40:58,517 - aqt.helper - DEBUG - helper 20560 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qttranslations-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha256
+2026-11-19 21:40:59,179 - aqt.helper - DEBUG - helper 14548 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qttools-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:40:59,179 - aqt.helper - INFO - helper 14548 Redirected: mirror.maeen.sa
+2026-11-19 21:41:00,070 - aqt.helper - INFO - helper 20560 Downloading qttranslations...
+2026-11-19 21:41:00,071 - aqt.installer - DEBUG - installer 20560 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qttranslations-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:41:01,354 - aqt.helper - DEBUG - helper 20560 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qttranslations-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:41:01,354 - aqt.helper - INFO - helper 20560 Redirected: mirror.maeen.sa
+2026-11-19 21:41:08,523 - aqt.helper - DEBUG - helper 20172 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z.sha256
+2026-11-19 21:41:10,258 - aqt.helper - INFO - helper 20172 Downloading MinGW...
+2026-11-19 21:41:10,259 - aqt.installer - DEBUG - installer 20172 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z
+2026-11-19 21:41:11,916 - aqt.helper - DEBUG - helper 20172 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z
+2026-11-19 21:41:11,917 - aqt.helper - INFO - helper 20172 Redirected: mirror.maeen.sa
+2026-11-19 21:41:14,479 - aqt.helper - DEBUG - helper 20172 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308d3dcompiler_47-x64.7z.sha256
+2026-11-19 21:41:16,251 - aqt.helper - INFO - helper 20172 Downloading d3dcompiler_47...
+2026-11-19 21:41:16,252 - aqt.installer - DEBUG - installer 20172 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308d3dcompiler_47-x64.7z
+2026-11-19 21:41:20,258 - aqt.helper - DEBUG - helper 20172 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308d3dcompiler_47-x64.7z
+2026-11-19 21:41:20,259 - aqt.helper - INFO - helper 20172 Redirected: mirror.maeen.sa
+2026-11-19 21:41:22,694 - aqt.helper - DEBUG - helper 20172 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308opengl32sw-64-mesa_11_2_2-signed_sha256.7z.sha256
+2026-11-19 21:41:23,627 - aqt.helper - INFO - helper 20172 Downloading opengl32sw...
+2026-11-19 21:41:23,627 - aqt.installer - DEBUG - installer 20172 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308opengl32sw-64-mesa_11_2_2-signed_sha256.7z
+2026-11-19 21:41:25,437 - aqt.helper - DEBUG - helper 20172 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308opengl32sw-64-mesa_11_2_2-signed_sha256.7z
+2026-11-19 21:41:25,438 - aqt.helper - INFO - helper 20172 Redirected: mirror.maeen.sa
+2026-11-19 21:50:03,478 - aqt.installer - WARNING - installer 16120 Caught PermissionError, terminating installer workers
+2026-11-19 21:50:03,544 - aqt.main - ERROR - installer 16120 Failed to write to base directory at C:\Users\HP\Qt
+==============================Suggested follow-up:==============================
+* Check that the destination is writable and does not already contain files owned by another user.
+2026-11-19 21:50:47,000 - aqt.main - INFO - installer 17108 aqtinstall(aqt) v3.3.0 on Python 3.13.3 [CPython MSC v.1943 64 bit (AMD64)]
+2026-11-19 21:50:47,005 - aqt.helper - DEBUG - helper 17108 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/Updates.xml.sha256
+2026-11-19 21:50:51,325 - aqt.helper - DEBUG - helper 17108 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/683/mingw/Updates.xml.sha256
+2026-11-19 21:50:53,136 - aqt.helper - DEBUG - helper 17108 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/683/mingw/Updates.xml.sha256
+2026-11-19 21:50:55,310 - aqt.helper - DEBUG - helper 17108 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/683/mingw/Updates.xml.sha256
+2026-11-19 21:50:56,412 - aqt.helper - DEBUG - helper 17108 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/683/mingw/Updates.xml.sha256
+2026-11-19 21:50:58,870 - aqt.helper - DEBUG - helper 17108 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtwebengine/683/mingw/Updates.xml.sha256
+2026-11-19 21:50:59,895 - aqt.helper - DEBUG - helper 17108 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/extensions/qtpdf/683/mingw/Updates.xml.sha256
+2026-11-19 21:51:02,872 - aqt.archives - INFO - archives 17108 Found extension qtpdf
+2026-11-19 21:51:07,268 - aqt.helper - DEBUG - helper 7876 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtbase-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha256
+2026-11-19 21:51:07,348 - aqt.helper - DEBUG - helper 1064 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtsvg-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha256
+2026-11-19 21:51:07,360 - aqt.helper - DEBUG - helper 20968 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtdeclarative-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha256
+2026-11-19 21:51:07,363 - aqt.helper - DEBUG - helper 16456 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qttools-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha256
+2026-11-19 21:51:08,193 - aqt.helper - INFO - helper 16456 Downloading qttools...
+2026-11-19 21:51:08,193 - aqt.helper - INFO - helper 1064 Downloading qtsvg...
+2026-11-19 21:51:08,194 - aqt.installer - DEBUG - installer 16456 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qttools-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:51:08,194 - aqt.installer - DEBUG - installer 1064 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtsvg-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:51:08,814 - aqt.helper - INFO - helper 7876 Downloading qtbase...
+2026-11-19 21:51:08,814 - aqt.installer - DEBUG - installer 7876 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtbase-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:51:09,028 - aqt.helper - INFO - helper 20968 Downloading qtdeclarative...
+2026-11-19 21:51:09,029 - aqt.installer - DEBUG - installer 20968 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtdeclarative-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:51:09,783 - aqt.helper - DEBUG - helper 16456 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qttools-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:51:09,783 - aqt.helper - INFO - helper 16456 Redirected: mirror.maeen.sa
+2026-11-19 21:51:09,792 - aqt.helper - DEBUG - helper 1064 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtsvg-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:51:09,793 - aqt.helper - INFO - helper 1064 Redirected: mirror.maeen.sa
+2026-11-19 21:51:11,509 - aqt.helper - DEBUG - helper 20968 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtdeclarative-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:51:11,509 - aqt.helper - INFO - helper 20968 Redirected: mirror.maeen.sa
+2026-11-19 21:51:11,592 - aqt.helper - DEBUG - helper 7876 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qtbase-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:51:11,592 - aqt.helper - INFO - helper 7876 Redirected: mirror.maeen.sa
+2026-11-19 21:51:13,758 - aqt.installer - INFO - installer 1064 Finished installation of qtsvg-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z in 6.42342190
+2026-11-19 21:51:13,944 - aqt.helper - DEBUG - helper 1064 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qttranslations-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z.sha256
+2026-11-19 21:51:15,500 - aqt.helper - INFO - helper 1064 Downloading qttranslations...
+2026-11-19 21:51:15,501 - aqt.installer - DEBUG - installer 1064 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qttranslations-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:51:16,614 - aqt.helper - DEBUG - helper 1064 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308qttranslations-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z
+2026-11-19 21:51:16,614 - aqt.helper - INFO - helper 1064 Redirected: mirror.maeen.sa
+2026-11-19 21:51:20,824 - aqt.installer - INFO - installer 1064 Finished installation of qttranslations-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z in 6.89281940
+2026-11-19 21:51:21,012 - aqt.helper - DEBUG - helper 1064 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z.sha256
+2026-11-19 21:51:22,331 - aqt.helper - INFO - helper 1064 Downloading MinGW...
+2026-11-19 21:51:22,331 - aqt.installer - DEBUG - installer 1064 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z
+2026-11-19 21:51:25,699 - aqt.helper - DEBUG - helper 1064 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z
+2026-11-19 21:51:25,699 - aqt.helper - INFO - helper 1064 Redirected: mirror.maeen.sa
+2026-11-19 21:51:48,902 - aqt.installer - INFO - installer 16456 Finished installation of qttools-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z in 41.54938390
+2026-11-19 21:51:48,967 - aqt.helper - DEBUG - helper 16456 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308d3dcompiler_47-x64.7z.sha256
+2026-11-19 21:51:50,212 - aqt.helper - INFO - helper 16456 Downloading d3dcompiler_47...
+2026-11-19 21:51:50,212 - aqt.installer - DEBUG - installer 16456 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308d3dcompiler_47-x64.7z
+2026-11-19 21:51:51,607 - aqt.helper - DEBUG - helper 16456 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308d3dcompiler_47-x64.7z
+2026-11-19 21:51:51,607 - aqt.helper - INFO - helper 16456 Redirected: mirror.maeen.sa
+2026-11-19 21:51:55,722 - aqt.installer - INFO - installer 16456 Finished installation of d3dcompiler_47-x64.7z in 6.76770600
+2026-11-19 21:51:56,226 - aqt.helper - DEBUG - helper 16456 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308opengl32sw-64-mesa_11_2_2-signed_sha256.7z.sha256
+2026-11-19 21:51:59,833 - aqt.helper - INFO - helper 16456 Downloading opengl32sw...
+2026-11-19 21:51:59,867 - aqt.installer - DEBUG - installer 16456 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308opengl32sw-64-mesa_11_2_2-signed_sha256.7z
+2026-11-19 21:52:02,636 - aqt.helper - DEBUG - helper 16456 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/qt.qt6.683.win64_mingw/6.8.3-0-202503201308opengl32sw-64-mesa_11_2_2-signed_sha256.7z
+2026-11-19 21:52:02,636 - aqt.helper - INFO - helper 16456 Redirected: mirror.maeen.sa
+2026-11-19 21:52:10,501 - aqt.installer - INFO - installer 16456 Finished installation of opengl32sw-64-mesa_11_2_2-signed_sha256.7z in 14.28735890
+2026-11-19 21:52:14,387 - aqt.installer - INFO - installer 7876 Finished installation of qtbase-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z in 67.12934100
+2026-11-19 21:52:29,243 - aqt.installer - INFO - installer 1064 Finished installation of MinGW-w64-x86_64-13.1.0-release-posix-seh-msvcrt-rt_v11-rev1-runtime.7z in 68.24553550
+2026-11-19 22:05:23,045 - aqt.installer - WARNING - installer 17108 Caught ArchiveDownloadError, terminating installer workers
+2026-11-19 22:05:23,432 - aqt.main - ERROR - installer 17108 Download of 6.8.3-0-202503201308qtdeclarative-Windows-Windows_10_22H2-Mingw-Windows-Windows_10_22H2-X86_64.7z has error: ('Connection broken: IncompleteRead(16694466 bytes read, 83698013 more expected)', IncompleteRead(16694466 bytes read, 83698013 more expected))
